@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Portofolio | Profil</title>
+    <style>
+        body {
+             font-family: Arial, sans-serif;
+            background-image: url("baground.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+            margin: 0;
+        }
+@font-face {
+    font-family: 'Irish font';
+    src: url("Irish font.woff") format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+        header {
+            background-image: url("Blue Minimalist Email Header 1.jpg");
+            background-size: cover;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        H1 { font-family: 'Irish font', sans-serif;}
+
+        nav {
+             width: 90%;
+    margin: 20px auto; /* biar ke tengah */
+    background-color: rgba(23, 31, 175, 0.6); /* transparan */
+    backdrop-filter: blur(10px); /* efek glass */
+    padding: 12px;
+    text-align: center;
+    border-radius: 15px;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .container {
+              font-family: 'Irish font', sans-serif;
+            letter-spacing: 1px;
+            width: 90%;
+            margin: 20px auto;
+             background-color: rgba(255, 255, 255, 0.7);
+            padding: 20px;
+            border-radius: 10px;
+        }
+        .spotify-section {
+    width: 100px;
+    margin: 20px auto;
+    padding: 15px;
+    background-color: rgba(255,255,255,0.6);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+}
+.spotify-section {
+    width: 90%;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.spotify-list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap; /* kalau sempit turun, bukan keluar */
+}
+
+.spotify-list iframe {
+    width: 300px;
+    height: 152px;
+    border-radius: 12px;
+}
+
+.spotify-section h2 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+        /* FOTO PROFIL */
+        .profile-photo {
+            position: relative;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        
+
+        .main-photo {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #30defd;
+}
+
+.chopper {
+    position: absolute;
+     width: 120px;
+
+     bottom: -15px;  /* turun ke bawah */
+    right: 423px;   /* geser ke kanan */
+    filter: drop-shadow(2px 4px 6px rgba(0,0,0,0.3));
+    
+
+
+    z-index: 2;
+}
+.chopper:hover {
+    transform: scale(1.05);
+}
+
+.title-flag {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* jarak teks & bendera */
+}
+
+.flag-icon {
+    width: 30px;
+    height: auto;
+
+    transition: 0.3s;
+}
+
+/* hover effect */
+.flag-icon:hover {
+    transform: scale(1.2);
+}
+
+        .content-text h2 {
+            color:#060d5e;
+        }
+
+        .content-text p {
+            text-align: justify;
+        }
+
+        footer {
+            background-color:rgba(23, 31, 175, 0.6); 
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+        .spotify-wrapper {
+    position: relative;
+}
+
+.floating-icon {
+    position: absolute;
+    width: 50px;
+
+    bottom: -5px;
+    right: 1010px;
+    transform: rotate(-15deg);
+    z-index: 2;
+    transition: 0.3s;
+}
+
+.floating-icon:hover {
+    transform: scale(1.1);
+}
+.floating-icon2 {
+    position: absolute;
+    width: 100px;
+
+    top: -10px;     /* posisi atas */
+    right: 30px;     /* posisi kiri */
+
+    transform: rotate(10deg);
+    z-index: 2;
+    transition: 0.3s;
+}
+
+.floating-icon2:hover {
+    transform: rotate(0deg) scale(1.1);
+}
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>PORTOFOLIO AIKA ADHINI</h1>
+    <p>Karya Nyata dari Proses Belajar</p>
+</header>
+
+<nav>
+    <a href="index.html">Beranda</a>
+    <a href="profil.html">Profil</a>
+    <a href="video.html">Video</a>
+    <a href="project.html">My Project</a>
+</nav>
+
+<div class="container">
+
+    <!-- FOTO DI PALING ATAS -->
+    <div class="profile-photo">
+    <img src="Ai's.png" class="main-photo" alt="Foto Profil">
+    <img src="Chopper the 3rd.png" class="chopper">
+</div>
+
+    <!-- ISI PROFIL -->
+    <div class="content-text">
+
+        <h2>Profil Singkat</h2>
+        <p>
+            <i>Aika Adhini Azzahra kelas 9 An Nasr SMPIT Al Haraki</i>
+        </p>
+
+        <h2 class="title-flag">
+    Tentang Saya
+    <img src="England flag.png" class="flag-icon">
+</h2>
+        <p>
+            <i> Halo! Nama saya Aika Adhini Azzahra bisa dipanggil Aika. Aku anak pertama dari 2 bersaudara dan umur kami hanya beda 2 tahun! Selama ini aku sangat senang baca buku dan merakit lego. Salah satu set yang menurut saya keren banget dan ingin dibeli adalah set Harry Potter yang Gringotts Wizarding Banks. Saya juga senang baca buku fantasy seperti Harry Potter juga buka misteri seperti Sherlock dan Poirot. Saya juga suka dengan film series atau juga anime, kalau series favoritnya itu A series of an unfortunate events by Lemony Snicket, kalau anime sekarang lagi ongoung di One Piece. Saya punya impian, nanti pas kuliah saya ingin kuliah di luar negeri, impiannya di negara negara Eropa, sebenernya bukan cuma buat kuliah tapi biar bisa keliling keliling ke tempat tempat iconic yang ada di film dan buku, sebenernya sih pengen liat liat dunia, gimana dunia di luar negeri bekerja, gimana orang orang disana beraktifitas, melihat budaya baru dan hal hal kayak gitu yang aku seneng banget kalo bisa lihat! Untuk sekarang negara impian saya ada di Inggris, Skotlandia, Swiss dan Irlandia sama satu di Asia, yaitu Jepang sama satu lagi deh kalo untuk study abroad, Finland!!   </i>
+        </p>
+
+       <h2 class="title-flag">
+    Minat dan Bakat
+    <img src="Loop.png" class="flag-icon">
+</h2>
+        <p>
+            <i>Saat ini memiliki minat di bidang matematika dan ipa, selain itu saya juga sedang tertarik dengan buku buku misteri dan fantasi seperti Sherlock Holmes, Harry Potter, Dll. Kalau bakat sepertinya bakat saya adalah kemampuan untuk menginggat beberapa hal dengan cepat. </i>
+        </p>
+
+        <h2>Cita-cita dan Harapan</h2>
+        <p>
+            <i>Untuk saat ini cita cita saya adalah untuk menjadi seorang Foodbiologist. Tetapi kalau cita cita diluar profesi, cita cita saya adalah untuk bisa melanjutkan pendidikan kuliah di luar negeri dan juga bisa berkeliling dunia.</i>
+        </p>
+
+        <h2>Kesan dan Pesan Selama Kelas IX</h2>
+        <p>
+            <i>Selama berada di kelas 9 saya sangat senang. Selama 1 semester lebih ini saya merasa sangat bersyukur bisa ditempatkan di kelas An Nasr. Di An Nasr itu lingkungannya seru, tidak ada yang main circle-circle jadi kami semua bisa bercanda, ngerjain tugas, dan lain lain itu kompak. Selain itu kegiatannya juga lumayan seru! Yang paling berkesan pastinya pas menang juara umum di classmeeting terakhir Goldstern! Terus saya juga bisa tasmi' juz 27 pas di kelas 9, jadi kayak seru aja gitu! Walaupun ujian dan tolkinya banyak banget, tapi temen sama gurunya suportif jadi tetep semangat! Aku seneng banget, kalo di An Nasr setiap hari bisa ketawa dan orangnya baik baik! </i>
+        </p>
+
+    </div>
+<div class="spotify-wrapper">
+
+  <div class="spotify-section">
+    <h2>Pretty Tune🎶</h2>
+
+    <div class="spotify-list">
+        <iframe src="https://open.spotify.com/embed/track/4Zwt0IkpzDOW2u0YfV94TK" height="152"></iframe>
+        <iframe src="https://open.spotify.com/embed/track/6PCUP3dWmTjcTtXY02oFdT" height="152"></iframe>
+        <iframe src="https://open.spotify.com/embed/track/1jXfVzMk8cSbvAXMML4Y4f" height="152"></iframe>
+    </div>
+  </div>
+
+  <!-- ICON NGAMBANG -->
+  <img src="1D-removebg-preview.png" class="floating-icon">
+  <img src="Luffy.png" class="floating-icon2">
+
+</div>
+<footer>
+    <p>Ujian Praktik Terintegrasi | SMPIT Al Haraki | Aika Adhini@2026</p>
+</footer>
+
+</body>
+</html>

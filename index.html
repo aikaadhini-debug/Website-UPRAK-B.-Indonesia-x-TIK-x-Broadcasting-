@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Portofolio | Beranda</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url("baground.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+            margin: 0;
+        }
+        @font-face {
+    font-family: 'Irish font';
+    src: url("Irish font.woff") format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+
+
+        header {
+            background-image: url("Blue Minimalist Email Header 1.jpg");
+            background-size: cover;
+            color: white;
+            text-align: center;
+            padding: 20px;
+           H1 { font-family: 'Irish font', sans-serif;}
+           P { font-family: 'Font', sans-serif;}
+        }
+
+        nav {
+             width: 90%;
+    margin: 20px auto; /* biar ke tengah */
+    background-color: rgba(23, 31, 175, 0.6); /* transparan */
+    backdrop-filter: blur(10px); /* efek glass */
+    padding: 12px;
+    text-align: center;
+    border-radius: 15px;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .container {
+            font-family: 'Irish font', sans-serif;
+            letter-spacing: 1px;
+            width: 90%;
+            margin: 20px auto;
+            background-color: rgba(255, 255, 255, 0.7);
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        /* GRID UTAMA */
+        .content-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 20px;
+        }
+
+        /* TEKS KIRI */
+        .content-text h2 {
+            color: #060d5e;
+        }
+
+        .content-text p {
+            text-align: justify;
+        }
+
+        /* GRID GAMBAR KANAN */
+    .content-gallery {
+         display: block;
+    }
+
+    .content-gallery img {
+          width: 90%;
+    height: auto;
+    display: block;
+    margin: auto;
+    margin-top: 70px;
+    border-radius: 15px;
+    }
+
+        footer {
+            background-color: rgba(23, 31, 175, 0.6); 
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        /* RESPONSIVE (HP) */
+        @media (max-width: 768px) {
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>PORTOFOLIO AIKA ADHINI</h1>
+    <p>Karya Nyata dari Proses Belajar</p>
+</header>
+
+<nav>
+    <a href="index.html">Beranda</a>
+    <a href="profil.html">Profil</a>
+    <a href="video.html">Video</a>
+    <a href="project.html">My Project</a>
+</nav>
+
+<div class="container">
+
+    <div class="content-grid">
+
+        <!-- BAGIAN KIRI: TEKS (WAJIB DIISI SENDIRI) -->
+        <div class="content-text">
+
+            <h2>Selamat Datang di Website Portofolio</h2>
+            <p>
+                Website ini merupakan media pendukung untuk menampilkan hasil
+                Ujian Praktik Terintegrasi. Konten utama pada website ini adalah
+                video broadcasting pembelajaran yang berisi penyampaian teks
+                argumentasi secara lisan.
+            </p>
+
+            <h2>Tentang Website Ini</h2>
+            <p>
+                Website ini merupakan website portofolio digital yang berisi
+                hasil karya dan pembelajaran saya selama mengikuti Ujian Praktik
+                Terintegrasi.
+            </p>
+
+            <h2>Tujuan Pembuatan Website</h2>
+            <p>
+                Tujuan pembuatan website ini adalah untuk menampilkan karya
+                yang telah saya buat serta melatih kemampuan saya dalam
+                membuat website sederhana menggunakan HTML.
+            </p>
+
+            <h2>Topik Argumentasi dan Alasan Pemilihan</h2>
+            <p>
+                <i>
+               Saya memilih topik ini karena ini adalah topik yang relevan dengan kegiatan dan kurikulum entrepreneur yang diajarkan oleh SMPIT Al Haraki. Oleh karena itu saya menggabungkan pentingnya kurikulum entrepreneur, praktik lapangan dan juga cerita pengalaman saya di Little Grande selama melakukan kegiatan IC. 
+                </i>
+            </p>
+
+            <h2>Harapan dari Video</h2>
+            <p>
+                <i>
+                Pesan dan harapan saya adalah semoga siapapun yang akan menonton video tersebut akan mendapat manfaat dari video yang ditonton. Mengutip salah satu kalimat yang akan ada dalam video "Sebaik-baiknya manusia adalah yang paling bermanfaat bagi manusia."
+                </i>
+            </p>
+
+            <h2>Refleksi, Kesan, dan Pesan</h2>
+            <p>
+                <i>
+                (Tuliskan hal-hal yang telah kamu pelajari melalui ujian
+                praktik ini atau selama belajar di kelas IX, serta kesan
+                dan pesan selama belajar di SMPIT Al Haraki.)
+                </i>
+            </p>
+
+        </div>
+
+        <!-- BAGIAN KANAN: GRID GAMBAR (BEBAS KREATIF) -->
+       <div class="content-gallery">
+         <img src="Another chopchop.jpg" alt="Chopper">
+
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>Ujian Praktik Terintegrasi | SMPIT Al Haraki | Aika Adhini@2026 </p>
+</footer>
+
+</body>
+</html>
